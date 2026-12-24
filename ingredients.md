@@ -20,10 +20,7 @@
 - 1/2 cuillère à café de piment d'Espelette ;
 - 250 ml de bouillon de bœuf, si le vin ne couvre pas presque la viande après le déglaçage.
 
-## Matériel et combustible
+## Matériel
 
-- Bois sec, non traité, adapté à votre cuisinière **ou** charbon de bois alimentaire ;
-- allume-feu adapté au foyer ;
-- eau à portée de main pour les besoins usuels de cuisine, sans la verser sur un foyer à charbon.
-
-La quantité de combustible dépend du foyer, de la météo et du tirage : prévoyez assez pour produire des braises régulières pendant environ 4 heures, plutôt qu'un feu très fort et bref.
+- Cocotte en fonte ou récipient inox avec couvercle, selon le mode de cuisson.
+- Couteau, planche, cuillère et ustensiles adaptés à la chaleur.
