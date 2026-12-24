@@ -1,8 +1,6 @@
-# Nomenclature des ingrédients — 6 à 8 personnes
+## Ingrédients — 6 à 8 personnes
 
-> Matières premières destinées à une cuisson lente en cocotte. La qualité du vin et du bœuf détermine le niveau de service.
-
-## Pour la cocotte
+### Pour la cocotte
 
 - 1,5 kg de bœuf à braiser, coupé en gros cubes (paleron, macreuse ou joue) ;
 - 750 ml de vin rouge ;
@@ -16,13 +14,13 @@
 - 1 bouquet garni (thym, laurier, persil) ;
 - sel et poivre.
 
-## Optionnel
+### Optionnel
 
 - 1 cuillère à café de paprika doux ;
 - 1/2 cuillère à café de piment d'Espelette ;
 - 250 ml de bouillon de bœuf, si le vin ne couvre pas presque la viande après le déglaçage.
 
-## Combustible et cuisson
+### Combustible et cuisson
 
 - Bois sec, non traité, adapté à votre cuisinière **ou** charbon de bois alimentaire ;
 - allume-feu adapté au foyer ;
