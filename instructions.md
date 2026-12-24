@@ -7,8 +7,8 @@
 ### Saisir et construire la sauce
 
 1. Chauffer l'huile dans la cocotte. {{ include:techniques/saisie-parametree.md }}
-1. Mettre les légumes de la marinade dans la cocotte et les faire revenir 5 à 10 minutes. Ajouter le beurre, puis la farine ; mélanger une minute pour la cuire sans la brûler.
-1. Verser progressivement le vin de la marinade en grattant les sucs. Porter à ébullition avant de poursuivre. Remettre la viande et le bouquet garni. Ajouter un peu de bouillon si nécessaire : le liquide doit arriver presque à hauteur de la viande.
+1. Mettre les légumes de la marinade dans la cocotte et les faire revenir 5 à 10 minutes. Ajouter le beurre, puis procéder à la liaison. {{ include:techniques/liaison-farine.md }}
+1. Utiliser le vin de la marinade pour déglacer. {{ include:techniques/deglacage.md }} Remettre la viande et le bouquet garni. Ajouter un peu de bouillon si nécessaire : le liquide doit arriver presque à hauteur de la viande.
 1. Saler légèrement et poivrer. Ajouter paprika et piment si souhaité.
 
 ### Mijoter : réguler la chaleur
