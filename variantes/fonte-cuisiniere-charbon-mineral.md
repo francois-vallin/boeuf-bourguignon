@@ -58,8 +58,8 @@ Réserver le vin, les légumes et le bouquet garni.
 ### Saisir et construire la sauce
 
 1. Chauffer l'huile dans la cocotte. Saisir le bœuf par petites fournées, sans entasser les morceaux. Réserver la viande au fur et à mesure.
-1. Mettre les légumes de la marinade dans la cocotte et les faire revenir 5 à 10 minutes. Ajouter le beurre, puis la farine ; mélanger une minute pour la cuire sans la brûler.
-1. Verser progressivement le vin de la marinade en grattant les sucs. Porter à ébullition avant de poursuivre. Remettre la viande et le bouquet garni. Ajouter un peu de bouillon si nécessaire : le liquide doit arriver presque à hauteur de la viande.
+1. Mettre les légumes de la marinade dans la cocotte et les faire revenir 5 à 10 minutes. Ajouter le beurre, puis procéder à la liaison. Incorporer la farine en mélangeant soigneusement. La laisser cuire brièvement sans la brûler avant d'ajouter progressivement le liquide.
+1. Utiliser le vin de la marinade pour déglacer. Verser le liquide de déglaçage dans le récipient et décoller les sucs avec une cuillère adaptée. Si le liquide provient d'une marinade de viande crue, le porter à ébullition avant de poursuivre. Remettre la viande et le bouquet garni. Ajouter un peu de bouillon si nécessaire : le liquide doit arriver presque à hauteur de la viande.
 1. Saler légèrement et poivrer. Ajouter paprika et piment si souhaité.
 
 ### Mijoter : réguler la chaleur
