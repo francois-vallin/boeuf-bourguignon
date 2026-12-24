@@ -10,9 +10,7 @@
 
 ## 2. Initialiser et stabiliser la chauffe
 
-1. Allumer la cuisinière à bois ou le charbon suffisamment tôt pour obtenir un lit de braises. Ne pas poser la cocotte sur un feu encore instable ou chargé de fumée.
-2. Répartir les braises pour créer deux zones : une zone chaude pour saisir, une zone plus douce pour mijoter. Sur une cuisinière à bois, la plaque la plus éloignée du foyer sert généralement au mijotage.
-3. Préparer une petite réserve de bois ou de charbon afin d'ajuster doucement la chauffe pendant la cuisson.
+{{ include:techniques/foyer.md }}
 
 ## 3. Saisir et construire la sauce
 
