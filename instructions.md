@@ -14,7 +14,7 @@
 4. Verser progressivement le vin de la marinade en grattant les sucs. Porter à ébullition avant de poursuivre. Remettre la viande et le bouquet garni. Ajouter un peu de bouillon si nécessaire : le liquide doit arriver presque à hauteur de la viande.
 5. Saler légèrement et poivrer. Ajouter paprika et piment si souhaité.
 
-### Mijoter : piloter les braises
+### Mijoter : réguler la chaleur
 
 1. Amener le liquide à frémissement, couvrir et poursuivre selon le mode de cuisson choisi.
 2. Maintenir un frémissement discret pendant {{ var:cuisson }}. Vérifier toutes les 20 à 30 minutes : la sauce ne doit ni bouillir fort ni cesser totalement de frémir trop longtemps.
@@ -32,7 +32,7 @@
 
 | Observation | Action |
 | --- | --- |
-| Ébullition continue, couvercle qui claque | Éloigner la cocotte et réduire les braises. |
-| Pas de petites bulles pendant longtemps | Rapprocher un peu la cocotte ou ajouter peu de combustible. |
-| Sauce qui réduit trop vite | Passer en zone douce et ajouter un peu de bouillon chaud. |
+| Ébullition continue, couvercle qui claque | Réduire la chaleur selon l’appareil. |
+| Pas de petites bulles pendant longtemps | Augmenter légèrement la chaleur. |
+| Sauce qui réduit trop vite | Réduire la chaleur et ajouter un peu de bouillon chaud. |
 | Viande encore ferme après 3 h | Continuer à feu doux : la tendreté vient du temps, pas d'un feu plus violent. |
