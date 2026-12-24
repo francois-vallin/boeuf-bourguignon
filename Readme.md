@@ -56,3 +56,12 @@ Prévoir deux zones : une zone chaude, proche du foyer, et une zone douce destin
 ## Licence
 
 Le contenu de ce dépôt est distribué sous [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). Il peut être partagé et adapté, y compris commercialement, avec attribution de la source.
+
+## Recette actualisée
+
+- [Recette complète générée](recette-complete.md)
+- [Ingrédients](ingredients.md)
+- [Instructions](instructions.md)
+- [Bibliothèque commune](https://github.com/francois-vallin/cuisine-commune)
+
+La recette complète est la référence actualisée automatiquement ; le contenu historique ci-dessus est conservé.
