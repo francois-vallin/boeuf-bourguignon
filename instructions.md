@@ -21,8 +21,8 @@
 ### Finaliser et servir
 
 1. Nettoyer et couper les champignons. Les ajouter 30 minutes avant la fin, ou les poêler séparément au beurre puis les incorporer à la fin pour une meilleure texture.
-1. Lorsque la viande est fondante, retirer le couvercle et augmenter brièvement la chaleur afin de réduire la sauce si besoin. Surveiller sans cesse pour éviter qu'elle n'attache.
-1. Rectifier sel et poivre. Laisser reposer {{ var:repos }}, feu coupé et cocotte couverte.
+1. Lorsque la viande est fondante : {{ include:techniques/reduction.md }}
+1. Rectifier sel et poivre. {{ include:techniques/repos-parametre.md }} Garder la cocotte couverte.
 1. Servir avec des pommes de terre, une purée ou des pâtes fraîches.
 
 ### Supervision : repères plutôt qu'un thermostat
@@ -33,3 +33,7 @@
 | Pas de petites bulles pendant longtemps | Augmenter légèrement la chaleur. |
 | Sauce qui réduit trop vite | Réduire la chaleur et ajouter un peu de bouillon chaud. |
 | Viande encore ferme après 3 h | Continuer à feu doux : la tendreté vient du temps, pas d'un feu plus violent. |
+
+## Conservation et réchauffage
+
+{{ include:securite/conservation.md }}
