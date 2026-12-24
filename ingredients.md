@@ -1,4 +1,4 @@
-## Ingrédients — 6 à 8 personnes
+## Ingrédients
 
 ### Pour la cocotte
 
@@ -20,7 +20,7 @@
 - 1/2 cuillère à café de piment d'Espelette ;
 - 250 ml de bouillon de bœuf, si le vin ne couvre pas presque la viande après le déglaçage.
 
-### Combustible et cuisson
+## Matériel et combustible
 
 - Bois sec, non traité, adapté à votre cuisinière **ou** charbon de bois alimentaire ;
 - allume-feu adapté au foyer ;
