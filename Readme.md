@@ -65,3 +65,7 @@ Le contenu de ce dépôt est distribué sous [Creative Commons Attribution 4.0 I
 - [Bibliothèque commune](https://github.com/francois-vallin/cuisine-commune)
 
 La recette complète est la référence actualisée automatiquement ; le contenu historique ci-dessus est conservé.
+
+## Choisir son mode de cuisson
+
+[Consulter les 15 variantes de cuisson](variantes/README.md).
