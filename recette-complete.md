@@ -4,7 +4,7 @@
 
 **Marinade :** 4 à 12 h · **Cuisson :** 2 h 30 à 3 h · **Repos :** 15 à 20 min
 
-## Ingrédients — 6 à 8 personnes
+## Ingrédients
 
 ### Pour la cocotte
 
@@ -26,7 +26,7 @@
 - 1/2 cuillère à café de piment d'Espelette ;
 - 250 ml de bouillon de bœuf, si le vin ne couvre pas presque la viande après le déglaçage.
 
-### Combustible et cuisson
+## Matériel et combustible
 
 - Bois sec, non traité, adapté à votre cuisinière **ou** charbon de bois alimentaire ;
 - allume-feu adapté au foyer ;
@@ -40,9 +40,9 @@ La quantité de combustible dépend du foyer, de la météo et du tirage : prév
 
 1. Éplucher les carottes, les oignons et l'ail. Couper les carottes et les oignons grossièrement.
 2. Mettre la viande, le vin, les carottes, les oignons, l'ail et le bouquet garni dans un grand récipient couvert.
-3. Laisser mariner au réfrigérateur 4 à 12 heures. Sortir le récipient 30 minutes avant la cuisson.
+3. Laisser mariner au réfrigérateur 4 à 12 h. Sortir le récipient 30 minutes avant la cuisson.
 
-### 2. Initialiser et stabiliser la chauffe
+### 2. Préparer le feu
 
 Obtenir des braises stables avant de poser la cocotte. Prévoir une zone chaude pour la saisie ou le départ de cuisson et une zone douce pour le mijotage. Ajuster le combustible par petites quantités.
 Sur une cuisinière à bois, la plaque la plus éloignée du foyer sert généralement au mijotage. Préparer une réserve de combustible et éviter de poser la cocotte sur un feu instable ou chargé de fumée.
@@ -50,7 +50,7 @@ Sur une cuisinière à bois, la plaque la plus éloignée du foyer sert généra
 ### 3. Saisir et construire la sauce
 
 1. Égoutter soigneusement la viande et les légumes de la marinade. Réserver le vin et le bouquet garni. Éponger la viande : elle dorera mieux.
-2. Chauffer l'huile dans la cocotte sur la zone chaude. Saisir les morceaux par petites fournées dans une cocotte chaude, sans les entasser. Réserver selon la recette.
+2. Chauffer l'huile dans la cocotte sur la zone chaude. Saisir le bœuf par petites fournées, sans entasser les morceaux. Réserver la viande au fur et à mesure.
 3. Mettre les légumes de la marinade dans la cocotte et les faire revenir 5 à 10 minutes. Ajouter le beurre, puis la farine ; mélanger une minute pour la cuire sans la brûler.
 4. Verser progressivement le vin de la marinade en grattant les sucs. Porter à ébullition avant de poursuivre. Remettre la viande et le bouquet garni. Ajouter un peu de bouillon si nécessaire : le liquide doit arriver presque à hauteur de la viande.
 5. Saler légèrement et poivrer. Ajouter paprika et piment si souhaité.
@@ -66,7 +66,7 @@ Sur une cuisinière à bois, la plaque la plus éloignée du foyer sert généra
 
 1. Nettoyer et couper les champignons. Les ajouter 30 minutes avant la fin, ou les poêler séparément au beurre puis les incorporer à la fin pour une meilleure texture.
 2. Lorsque la viande est fondante, retirer le couvercle et rapprocher brièvement la cocotte de la zone chaude afin de réduire la sauce si besoin. Surveiller sans cesse pour éviter qu'elle n'attache.
-3. Rectifier sel et poivre. Laisser reposer 15 à 20 minutes, feu coupé et cocotte couverte.
+3. Rectifier sel et poivre. Laisser reposer 15 à 20 min, feu coupé et cocotte couverte.
 4. Servir avec des pommes de terre, une purée ou des pâtes fraîches.
 
 ### Supervision : repères plutôt qu'un thermostat
