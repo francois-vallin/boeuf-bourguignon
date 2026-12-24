@@ -100,3 +100,5 @@ Utiliser uniquement le combustible autorisé par le fabricant de l'appareil. Le 
 | Pas de petites bulles pendant longtemps | Rapprocher un peu la cocotte ou ajouter peu de combustible. |
 | Sauce qui réduit trop vite | Passer en zone douce et ajouter un peu de bouillon chaud. |
 | Viande encore ferme après 3 h | Continuer à feu doux : la tendreté vient du temps, pas d'un feu plus violent. |
+
+[Consulter les variantes par appareil, énergie et récipient](variantes/README.md).
